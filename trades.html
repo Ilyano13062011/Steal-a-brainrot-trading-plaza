@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brainrot Trading - Trades</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <h2 class="logo">Brainrot<br>Trading</h2>
+
+      <button class="sidebar-btn">+ Nieuwe Server</button>
+      <a href="shop.html" class="sidebar-link">Shop</a>
+      <a href="index.html" class="sidebar-link">Home</a>
+
+      <div class="server-list">
+        <h3>Servers</h3>
+        <div class="server-card active">💬 Trading NL</div>
+        <div class="server-card">🔥 Rare Trades</div>
+        <div class="server-card">🎮 Item Deals</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Trading Chat</h1>
+          <p>Chat met andere traders en voeg foto's van je items toe.</p>
+        </div>
+      </header>
+
+      <section class="chat-box" id="chatBox">
+        <div class="message">
+          <div class="avatar">I</div>
+          <div class="message-content">
+            <div class="message-top">
+              <span class="username">ilyanoke7</span>
+              <span class="time">nu</span>
+            </div>
+            <p>Trading money money puggy</p>
+          </div>
+        </div>
+
+        <div class="message other">
+          <div class="avatar">T</div>
+          <div class="message-content">
+            <div class="message-top">
+              <span class="username">TraderMax</span>
+              <span class="time">1 min geleden</span>
+            </div>
+            <p>Welke items zoek je?</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-input-area">
+        <input type="text" id="username" placeholder="Gebruikersnaam" value="ilyanoke7" />
+        <input type="text" id="messageInput" placeholder="Typ hier je bericht..." />
+        <input type="text" id="imageInput" placeholder="Link naar afbeelding (optioneel)" />
+        <button onclick="sendMessage()">Verstuur</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
